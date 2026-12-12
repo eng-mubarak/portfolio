@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng. Mubarak | IT Engineer & Digital Solutions</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="assets/fa/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-dark: #070b12;
+      --bg-card: #0d1424;
+      --bg-card-hover: #121c32;
+      --border-color: #1a2640;
+      --primary-blue: #0077ff;
+      --primary-hover: #005fd1;
+      --accent-cyan: #38bdf8;
+      --text-white: #ffffff;
+      --text-gray: #94a3b8;
+      --text-muted: #64748b;
+      --tag-bg: #132238;
+      --tag-text: #60a5fa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: 0.25s ease;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navbar */
+    header.navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #0077ff, #00d2ff);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--text-white);
+    }
+
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--primary-blue);
+    }
+
+    .btn-talk {
+      background: transparent;
+      border: 1px solid #1e3a8a;
+      padding: 10px 22px;
+      border-radius: 30px;
+      color: var(--text-white);
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.3s;
+    }
+
+    .btn-talk:hover {
+      background: var(--primary-blue);
+      border-color: var(--primary-blue);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 70px 0 60px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-sub {
+      color: var(--accent-cyan);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero-title span {
+      color: var(--primary-blue);
+    }
+
+    .hero-roles {
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+    .hero-desc {
+      color: var(--text-gray);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--primary-blue);
+      color: #fff;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-white);
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary-blue);
+      background: rgba(0, 119, 255, 0.08);
+    }
+
+    .hero-socials {
+      display: flex;
+      gap: 18px;
+    }
+
+    .hero-socials a {
+      color: var(--text-gray);
+      font-size: 1.25rem;
+    }
+
+    .hero-socials a:hover {
+      color: var(--accent-cyan);
+    }
+
+    /* Hero Image */
+    .hero-image-wrap {
+      position: relative;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .image-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(255,255,255,0.1);
+      max-width: 420px;
+      width: 100%;
+      background: #0d1424;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .handwritten-badge {
+      position: absolute;
+      bottom: 30px;
+      left: 20px;
+      color: rgba(255,255,255,0.95);
+      font-family: 'Brush Script MT', cursive, sans-serif;
+      font-size: 2.2rem;
+      line-height: 1.1;
+      transform: rotate(-8deg);
+      text-shadow: 0 4px 12px rgba(0,0,0,0.9);
+      pointer-events: none;
+    }
+
+    .side-pill {
+      position: absolute;
+      right: -25px;
+      top: 40%;
+      writing-mode: vertical-rl;
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      color: var(--text-muted);
+      border-left: 1px solid var(--border-color);
+      padding-left: 10px;
+    }
+
+    /* Section Global Headers */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 28px;
+    }
+
+    .section-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .section-num {
+      color: var(--primary-blue);
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 800;
+    }
+
+    .section-title span {
+      color: var(--primary-blue);
+    }
+
+    .view-all {
+      color: var(--primary-blue);
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .view-all:hover {
+      text-decoration: underline;
+    }
+
+    /* Section: About Me */
+    .about-section {
+      padding: 60px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 35px;
+      align-items: center;
+    }
+
+    .about-text {
+      color: var(--text-gray);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .quote-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 35px 30px;
+      position: relative;
+    }
+
+    .quote-icon {
+      font-size: 2.2rem;
+      color: var(--primary-blue);
+      margin-bottom: 12px;
+    }
+
+    .quote-text {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #fff;
+    }
+
+    .quote-line {
+      width: 40px;
+      height: 3px;
+      background: var(--primary-blue);
+      margin-top: 18px;
+    }
+
+    /* Section: Skills */
+    .skills-section {
+      padding: 50px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .skill-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 24px 20px;
+      transition: 0.25s;
+    }
+
+    .skill-box:hover {
+      border-color: var(--primary-blue);
+      background: var(--bg-card-hover);
+      transform: translateY(-4px);
+    }
+
+    .skill-icon {
+      font-size: 1.8rem;
+      color: var(--accent-cyan);
+      margin-bottom: 16px;
+    }
+
+    .skill-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .skill-sub {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1.4;
+    }
+
+    /* Section: Featured Projects */
+    .projects-section {
+      padding: 60px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: 0.25s;
+    }
+
+    .project-card:hover {
+      border-color: #2b4570;
+      transform: translateY(-5px);
+    }
+
+    .project-thumb {
+      height: 200px;
+      width: 100%;
+      background: #152033;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .project-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .project-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--text-gray);
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .project-tag {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(96, 165, 250, 0.2);
+    }
+
+    .project-link {
+      color: var(--accent-cyan);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-link:hover {
+      color: #fff;
+    }
+
+    /* Section: Get In Touch */
+    .contact-section {
+      padding: 60px 0;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .contact-subtitle {
+      color: var(--text-gray);
+      margin-top: -16px;
+      margin-bottom: 26px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 20px;
+    }
+
+    .channels-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .channel-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 18px 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: 0.2s;
+    }
+
+    .channel-box:hover {
+      border-color: var(--primary-blue);
+      background: var(--bg-card-hover);
+    }
+
+    .channel-icon {
+      font-size: 1.5rem;
+      color: var(--accent-cyan);
+    }
+
+    .channel-info h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .channel-info p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .work-banner {
+      background: linear-gradient(135deg, #0066ff, #0044bb);
+      border-radius: 16px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      box-shadow: 0 10px 30px rgba(0, 102, 255, 0.3);
+    }
+
+    .work-banner i {
+      font-size: 2.2rem;
+    }
+
+    .work-banner h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: #0044bb;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-white:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 30px 0;
+      margin-top: 40px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-tagline {
+      display: flex;
+      gap: 15px;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-image-wrap { justify-content: center; margin-top: 30px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-title { font-size: 2.6rem; }
+      .channels-grid { grid-template-columns: 1fr; }
+      .footer-flex { flex-direction: column; gap: 15px; text-align: center; }
+    }
+
+    .custom-modal { display:none; position:fixed; z-index:99999; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.85); backdrop-filter:blur(6px); overflow-y:auto; padding:40px 15px; box-sizing:border-box; }
+    .custom-modal-content { background:#0d1424; margin:auto; padding:25px; border:1px solid #1a2640; border-radius:14px; max-width:850px; color:#fff; position:relative; box-shadow:0 20px 40px rgba(0,0,0,0.6); }
+    .close-btn { position:absolute; right:20px; top:15px; font-size:28px; cursor:pointer; color:#94a3b8; line-height:1; }
+    .close-btn:hover { color:#fff; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-logo">M</div>
+        <span>Eng. Mubarak</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-talk">Let's Talk &rarr;</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-sub">Hello, I'm</p>
+          <h1 class="hero-title">Eng. <span>Mubarak</span></h1>
+          <p class="hero-roles">IT Engineer | Software Development | Front-End Development | Data Analysis | Power BI | Digital Solutions | Business & Project Management | Entrepreneurship</p>
+          <p class="hero-desc">
+            I build reliable digital solutions, data-driven dashboards, and scalable systems that turn ideas into practical, high-impact business results.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View My Projects &rarr;</a>
+            <a href="#contact" class="btn-outline"><i class="fa-regular fa-envelope"></i> Contact Me</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/eng-mubarak" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="image-card">
+            <!-- صورتك الشخصية الأصلية بضمان كامل -->
+            <img id="personalImg" src="images/me.jpg" alt="Eng. Mubarak" />
+            <div class="handwritten-badge">Turn Ideas<br>Into Solutions</div>
+          </div>
+          <div class="side-pill">TECH &bull; DATA &bull; SOLUTIONS &bull; A BETTER TOMORROW</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 About Me -->
+    <section class="about-section" id="about">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-num">01 &mdash;</span>
+          <h2 class="section-title">About <span>Me</span></h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p class="about-text">
+            I’m an IT Engineer passionate about technology, data, and business development. I combine software development, front-end development, data analysis, Power BI, and digital solutions with project management and entrepreneurship to turn ideas into practical, scalable, and impactful projects.
+          </p>
+          <a href="#projects" class="btn-outline" style="border-radius:30px; font-size:0.9rem;">More About Me &rarr;</a>
+        </div>
+
+        <div class="quote-box">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="quote-text">Good Systems Create Opportunities.</p>
+          <div class="quote-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Skills -->
+    <section class="skills-section" id="skills">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-num">02 &mdash;</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <a href="#skills" class="view-all">View All Skills &rarr;</a>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 class="skill-title">Software & Front-End</h3>
+          <p class="skill-sub">Web Applications, Responsive UI & Digital Solutions</p>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-chart-simple"></i></div>
+          <h3 class="skill-title">Data Analysis</h3>
+          <p class="skill-sub">Excel, SQL, Data Cleaning & Business Insights</p>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-chart-column"></i></div>
+          <h3 class="skill-title">Power BI</h3>
+          <p class="skill-sub">Interactive Dashboards & Executive Reports</p>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-list-check"></i></div>
+          <h3 class="skill-title">Project Management</h3>
+          <p class="skill-sub">Agile Delivery, Planning & Execution</p>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3 class="skill-title">Entrepreneurship</h3>
+          <p class="skill-sub">Scalable Products & Business Growth</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Featured Projects -->
+    <section class="projects-section" id="projects">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-num">03 &mdash;</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <a href="#projects" class="view-all">View All Projects &rarr;</a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Electrical POS -->
+        <div class="project-card">
+          <div class="project-thumb">
+            <img src="images/1.png" alt="Electrical Supplies Store" />
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Electrical Supplies Store — POS & Inventory System</h3>
+            <p class="project-desc">Full-featured Point-of-Sale and inventory management system for electrical retail stores, built with Laravel and React. Includes real-time inventory tracking, sales analytics, and role-based access control.</p>
+            <div class="project-tags">
+              <span class="project-tag">Laravel</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">REST API</span>
+            </div>
+            <a href="javascript:void(0)" onclick="openModal('proj1')" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Project 2: IT Support Ticketing -->
+        <div class="project-card">
+          <div class="project-thumb">
+            <img src="images/4.png" alt="IT Support Ticketing System" />
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">IT Support Ticketing System</h3>
+            <p class="project-desc">Full-stack support ticketing system for tracking IT issues, with role-based access and real-time chat between employees and IT engineers.</p>
+            <div class="project-tags">
+              <span class="project-tag">Laravel</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+            <a href="javascript:void(0)" onclick="openModal('proj2')" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Project 3: Nexus Workspace -->
+        <div class="project-card">
+          <div class="project-thumb">
+            <img src="images/7.png" alt="Nexus Workspace" />
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Nexus Workspace — Founder & CEO | Business & Operations</h3>
+            <p class="project-desc">Founded and lead Nexus Workspace as the Owner and CEO, overseeing a multi-branch coworking workspace with 3 branches. Responsible for daily operations, financial management, commercial strategy, and continuous development.</p>
+            <div class="project-tags">
+              <span class="project-tag">Founder & CEO</span>
+              <span class="project-tag">Entrepreneurship</span>
+              <span class="project-tag">Business Management</span>
+              <span class="project-tag">Operations Management</span>
+            </div>
+            <a href="javascript:void(0)" onclick="openModal('proj3')" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Project 4: Saudi Logistics BI Dashboard -->
+        <div class="project-card">
+          <div class="project-thumb">
+            <img src="images/10.png" alt="Saudi Delivery & Logistics" />
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Saudi Delivery & Logistics — Business Intelligence Dashboard</h3>
+            <p class="project-desc">Interactive Business Intelligence dashboard for analyzing delivery and logistics operations, built with Microsoft Power BI using an Excel-based ERP dataset. Includes KPI tracking, driver performance, revenue/expense analysis, and interactive filters.</p>
+            <div class="project-tags">
+              <span class="project-tag">Power BI</span>
+              <span class="project-tag">Excel</span>
+              <span class="project-tag">DAX</span>
+              <span class="project-tag">Data Analysis</span>
+            </div>
+            <a href="javascript:void(0)" onclick="openModal('proj4')" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Project 5: Doctor App PoC -->
+        <div class="project-card">
+          <div class="project-thumb">
+            <img src="images/doctor-thumb.png" alt="Find Your Doctor App" />
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Find Your Doctor — Telemedicine MVP &amp; Prototype</h3>
+            <p class="project-desc">An experimental mobile application and Proof of Concept (PoC) built to test interactive telemedicine workflows. Features live doctor streaming integrations, sub-second real-time messaging using unique user IDs, and mock modules for on-demand medical visits, lab tests, and pharmacy ordering.</p>
+            <div class="project-tags">
+              <span class="project-tag">Flutter</span>
+              <span class="project-tag">Dart</span>
+              <span class="project-tag">Firebase</span>
+              <span class="project-tag">Firestore</span>
+              <span class="project-tag">Real-Time Chat</span>
+              <span class="project-tag">Video Streaming</span>
+              <span class="project-tag">WebRTC</span>
+              <span class="project-tag">REST API</span>
+              <span class="project-tag">MVP / Prototype</span>
+            </div>
+            <a href="javascript:void(0)" onclick="openModal('proj5')" class="project-link">View Project &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Get In Touch -->
+    <section class="contact-section" id="contact">
+      <div class="section-header" style="margin-bottom:10px;">
+        <div class="section-title-wrap">
+          <span class="section-num">04 &mdash;</span>
+          <h2 class="section-title">Get In <span>Touch</span></h2>
+        </div>
+      </div>
+      <p class="contact-subtitle">Have a project in mind? Let's build it together.</p>
+
+      <div class="contact-grid">
+        <div class="channels-grid">
+          <a href="mailto:mahmoud.khalid.mubarak@gmail.com" class="channel-box">
+            <i class="fa-regular fa-envelope channel-icon"></i>
+            <div class="channel-info">
+              <h4>Email</h4>
+              <p>mahmoud.khalid.mubarak@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com" target="_blank" class="channel-box">
+            <i class="fa-brands fa-linkedin channel-icon"></i>
+            <div class="channel-info">
+              <h4>LinkedIn</h4>
+              <p>linkedin.com/in/mubarak</p>
+            </div>
+          </a>
+
+          <a href="https://youtube.com" target="_blank" class="channel-box">
+            <i class="fa-brands fa-youtube channel-icon"></i>
+            <div class="channel-info">
+              <h4>YouTube</h4>
+              <p>youtube.com/@mubarak</p>
+            </div>
+          </a>
+
+          <a href="https://instagram.com" target="_blank" class="channel-box">
+            <i class="fa-brands fa-instagram channel-icon"></i>
+            <div class="channel-info">
+              <h4>Instagram</h4>
+              <p>instagram.com/mubarak</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="work-banner">
+  <i class="fa-brands fa-whatsapp"></i>
+  <h3>Let's Work Together</h3>
+  <a href="https://wa.me/201270007324?text=Hello%20Eng.%20Mubarak,%20I%20want%20to%20work%20with%20you." target="_blank" class="btn-white">Chat on WhatsApp &rarr;</a>
+</div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-flex">
+        <div>
+          <strong>Eng. Mubarak</strong><br>
+          <small>IT Engineer | Digital Solutions</small>
+        </div>
+        <div class="footer-tagline">
+          <span>Build</span> &bull; <span>Analyze</span> &bull; <span>Automate</span> &bull; <span>Grow</span>
+        </div>
+        <div>
+          <span>Thank you for visiting!</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Popups for Projects -->
+  <div id="proj1-modal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="close-btn" onclick="closeModal('proj1')">&times;</span>
+      <h3 style="margin-bottom:15px;">Electrical Supplies Store — POS & Inventory</h3>
+      <img src="images/2.png" style="width:100%; border-radius:8px; margin-bottom:15px;" />
+      <img src="images/3.png" style="width:100%; border-radius:8px;" />
+    </div>
+  </div>
+
+  <div id="proj2-modal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="close-btn" onclick="closeModal('proj2')">&times;</span>
+      <h3 style="margin-bottom:15px;">IT Support Ticketing System</h3>
+      <img src="images/5.png" style="width:100%; border-radius:8px; margin-bottom:15px;" />
+      <img src="images/6.png" style="width:100%; border-radius:8px;" />
+    </div>
+  </div>
+
+  <div id="proj3-modal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="close-btn" onclick="closeModal('proj3')">&times;</span>
+      <h3 style="margin-bottom:15px;">Nexus Workspace — Operations & Spaces</h3>
+      <img src="images/8.png" style="width:100%; border-radius:8px; margin-bottom:15px;" />
+      <img src="images/9.png" style="width:100%; border-radius:8px;" />
+    </div>
+  </div>
+
+  <div id="proj4-modal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="close-btn" onclick="closeModal('proj4')">&times;</span>
+      <h3 style="margin-bottom:15px;">Saudi Delivery & Logistics — Power BI Dashboard</h3>
+      <img src="images/11.png" style="width:100%; border-radius:8px; margin-bottom:15px;" />
+      <img src="images/12.png" style="width:100%; border-radius:8px;" />
+    </div>
+  </div>
+
+  <!-- Modal 5: Doctor App Video -->
+  <div id="proj5-modal" class="custom-modal">
+    <div class="custom-modal-content">
+      <span class="close-btn" onclick="closeModal('proj5')">&times;</span>
+      <h3 style="margin-bottom:15px; color:#fff;">Find Your Doctor — Prototype Demo</h3>
+      <video id="doctorVideo" controls width="100%" playsinline style="border-radius:8px; max-height:500px; background:#000;">
+        <source src="images/doctor-app.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      var modal = document.getElementById(id + '-modal');
+      if (modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+        if (id === 'proj5') {
+          var video = document.getElementById('doctorVideo');
+          if (video) {
+            video.currentTime = 0;
+            video.play().catch(function(err){ console.log(err); });
+          }
+        }
+      }
+    }
+
+    function closeModal(id) {
+      var modal = document.getElementById(id + '-modal');
+      if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+        if (id === 'proj5') {
+          var video = document.getElementById('doctorVideo');
+          if (video) { video.pause(); }
+        }
+      }
+    }
+
+    window.addEventListener('click', function(e) {
+      if (e.target.classList.contains('custom-modal')) {
+        e.target.style.display = 'none';
+        document.body.style.overflow = 'auto';
+        var video = document.getElementById('doctorVideo');
+        if (video) { video.pause(); }
+      }
+    });
+  </script>
+
+</body>
+</html>
